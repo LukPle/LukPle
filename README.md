@@ -1,8 +1,10 @@
 ## Hey there, I'm Lukas 👋
 
-I design and develop products with people in mind.  
+I turn pixels into products.
 
-From mobile apps to web experiences, I love to build meaningful software covering concept and design all the way to release and growth. Check out my projects below or connect with me on my socials to find out more.
+As software becomes easier to build, knowing what’s worth building matters more than ever. I bring technology, design and business together to create products that matter.
+
+Check out my projects below or connect with me on my socials to find out more.
 
 **My Focus**  
 Mobile App Development • Product Management • Human-Centered Design

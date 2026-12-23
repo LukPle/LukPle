@@ -2,7 +2,7 @@
 
 I turn pixels into products.
 
-As software becomes easier to build, knowing what’s worth building matters more than ever. I bring technology, design and business together to create products that matter.
+As software becomes easier to build, knowing what’s worth building matters even more. I work at the intersection of technology, design, and business to create products that actually matter.
 
 Check out my projects below or connect with me on my socials to find out more.
 
